@@ -17,6 +17,6 @@ You can also fully customize the requirements for each entry!
 ### Quick Links:
 - [Spigot Page](https://www.spigotmc.org/resources/techtree.82209/)
 - [Progress Trello](https://trello.com/b/3EEKznhn/arias-plugins)
-- [Discord Server](https://discord.gg/WatwDAb)
+- [Discord Server](https://discord.gg/K3tqXfT)
 
 ***
