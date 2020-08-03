@@ -23,7 +23,7 @@ For a list of available Requirements, see [Tech Requirements](Tech-Requirements)
 Both `rewards` and `requirements` are String Lists containing Line Configs.  
 These line configs have a key and then a short JSONObject containing required information.  
 An example of two Line Configurations:  
-`- 'permission{node="tt.example.permission"}'` (Example Reward)  
+> `- 'permission{node="tt.example.permission"}'` (Example Reward)  
 This will grant the player the `tt.example.permission` when they unlock the entry.  
-`- 'entry{tree="example-tree",path="example-entry"}'` (Example Requirement)  
+> `- 'entry{tree="example-tree",path="example-entry"}'` (Example Requirement)  
 This will require the player to have unlocked the entry with an id of ´example-entry´ in the tech tree with the id: `example-tree`.
