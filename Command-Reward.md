@@ -7,3 +7,6 @@ Line Config Arg. | Description
 ------------ | -------------
 `format` (String) | The command to be ran.
 `console` (Boolean) | Whether or not to run the command from console. (Default: false)
+
+## Example
+`- 'command{format="/say Test Command!",console=true}'`
