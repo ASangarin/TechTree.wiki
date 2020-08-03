@@ -6,7 +6,34 @@ Each _.yml_ file can contain any amount of entry configurations.
 Example structure of a TechTree config file:
 ```YML
 #example structure of each techtree
+title: "Displayed in the GUI" # Supports colors!
+display-name "Displayed when Referenced" # Supports colors!
+id: "techtree-id"
 
+entries:
+  entry1-name: # This is the ID of the entry! Can be anything
+    slot: 11 # Which slot to show this in
+    name: "Epic Entry" # Shows up in the GUI
+    display:
+      material: APPLE # The base material to display
+      custom-model-data: 1 # For custom textures
+      description: # Will replace the <desc> tag in lore.
+      - "&6Color codes!"
+      - "Multi-Lined!"
+    requirements:
+    - 'lineconfig{entry=1,example=true}' # Check out the Line
+    - 'lineconfig{entry=2,example=true}' # Configurations below!
+    rewards:
+    - 'lineconfig{entry=1,example=true}' # Check out the Line
+    - 'lineconfig{entry=2,example=true}' # Configurations below!
+  entry2-name: # This is the ID of the entry! Can be anything
+    slot: 15 # Which slot to show this in
+    name: "Another Entry!!" # Shows up in the GUI
+    display:
+      material: ARROW
+      description: ["Simple lore line..."]
+    requirements: [] # No requirements!
+    rewards: [] # No rewards!
 ```
 
 ## Tech Rewards
