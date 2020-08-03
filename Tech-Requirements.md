@@ -4,7 +4,7 @@ See [Configuration](Configuration#tech-requirements)!
 ## List of Requirements
 Config Key | Description
 ------------ | -------------
-[entry](Entry-Requirements) | Requires the player to have another entry unlocked
+[entry](Entry-Requirement) | Requires the player to have another entry unlocked
 
 ## List of Rewards from External Plugins
 ### [Vault](https://www.spigotmc.org/resources/vault.34315/) Requirements
