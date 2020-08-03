@@ -11,6 +11,7 @@ You can also fully customize the requirements for each entry!
 ### Common Wiki Links:
 - [Installation](https://github.com/ASangarin/TechTree/wiki/Installation)
 - [Configuration](https://github.com/ASangarin/TechTree/wiki/Configuration)
+- [Compatible Plugins](https://github.com/ASangarin/TechTree/wiki/Compatible-Plugins)
 - [Rewards](https://github.com/ASangarin/TechTree/wiki/Rewards)
 - [Requirements](https://github.com/ASangarin/TechTree/wiki/Requirements)
 - [API](https://github.com/ASangarin/TechTree/wiki/API)
