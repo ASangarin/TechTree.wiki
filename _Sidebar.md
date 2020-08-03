@@ -3,6 +3,7 @@
 ### [Getting started](Home)
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Compatible Plugins](Compatible-Plugins)
 ### [Tech Rewards](Tech-Rewards)
 * [Command](Command-Reward)  
 [**External Rewards**](Tech-Rewards#list-of-rewards-from-external-plugins)
