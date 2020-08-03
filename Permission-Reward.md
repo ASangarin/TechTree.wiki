@@ -1,5 +1,5 @@
 ## Feature
-**REQUIRES VAULT**
+**REQUIRES VAULT**  
 Grants the player a permission node when the entry in context is unlocked.
 ## Arguments
 Line Config Arg. | Description
