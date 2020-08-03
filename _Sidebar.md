@@ -14,5 +14,5 @@
 * **Vault -** [Money](Money-Requirement)
 * **MMOItems -** [MMOItem](MMOItem-Requirement)
 ### [API](API)
-* [Custom Rewards & Requirements](API#custom-rewards-&-requirements)
-* [Custom Rewards & Requirements](API#custom-rewards-&-requirements)
+* [Custom Rewards & Requirements](API#custom-rewards--requirements)
+* [Registering Rewards & Requirements](API#registering-rewards--requirements)
