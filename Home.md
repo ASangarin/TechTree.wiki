@@ -12,8 +12,8 @@ You can also fully customize the requirements for each entry!
 - [Installation](https://github.com/ASangarin/TechTree/wiki/Installation)
 - [Configuration](https://github.com/ASangarin/TechTree/wiki/Configuration)
 - [Compatible Plugins](https://github.com/ASangarin/TechTree/wiki/Compatible-Plugins)
-- [Rewards](https://github.com/ASangarin/TechTree/wiki/Rewards)
-- [Requirements](https://github.com/ASangarin/TechTree/wiki/Requirements)
+- [Rewards](https://github.com/ASangarin/TechTree/wiki/Tech-Rewards)
+- [Requirements](https://github.com/ASangarin/TechTree/wiki/Tech-Requirements)
 - [API](https://github.com/ASangarin/TechTree/wiki/API)
 ### Quick Links:
 - [Spigot Page](https://www.spigotmc.org/resources/techtree.82209/)
