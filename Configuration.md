@@ -1,6 +1,7 @@
 ## Understanding the Configuration:
 
-TechTree reads any _.yml_ file from the `techtrees` folder inside the main plugin folder of TechTree. Each _.yml_ file can contain any amount of entry configurations.
+TechTree reads any _.yml_ file from the `techtrees` folder inside the main plugin folder of TechTree.  
+Each _.yml_ file can contain any amount of entry configurations.
 
 Example structure of a TechTree config file:
 ```YML
