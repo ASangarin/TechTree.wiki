@@ -1,5 +1,5 @@
 ## Feature
-**REQUIRES VAULT**  
+**REQUIRES MMOITEMS**  
 Requires the player to have higher than or equals the amount of MMOItems in their inventory.  
 ## Arguments
 Line Config Arg. | Description
