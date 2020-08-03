@@ -10,15 +10,13 @@ Example structure of a TechTree config file:
 
 ## Tech Rewards
 Rewards are certain triggers that are triggered when the player unlocks the entry in context.  
-For a list of Rewards, see [Tech Rewards](Tech-Rewards)
+These are configured as a list of 'Line Configurations'. More about those below!  
+For a list of available Rewards, see [Tech Rewards](Tech-Rewards)
 
 ## Tech Requirements
-Want certain things to happen once a player starts breaking a block? Set them on fire, maybe?  
-Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different .
-```YML
-
-```
-For a list of Requirements, see [Tech Requirements](Tech-Requirements)
+Requirements are certain conditions that must be met before the player can unlock the entry in context.  
+These are configured as a list of 'Line Configurations'. More about those below!  
+For a list of available Requirements, see [Tech Requirements](Tech-Requirements)
 
 ## Line Configuration
 Both `rewards` and `requirements` are String Lists containing Line Configs.  
