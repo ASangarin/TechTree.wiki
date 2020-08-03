@@ -1,0 +1,30 @@
+## Understanding the Configuration:
+
+TechTree reads any _.yml_ file from the `techtrees` folder inside the main plugin folder of TechTree. Each _.yml_ file can contain any amount of entry configurations.
+
+Example structure of a TechTree config file:
+```YML
+#example structure of each techtree
+
+```
+
+## Tech Rewards
+Rewards are certain triggers that are triggered when the player unlocks the entry in context.
+For a list of Rewards, see [Tech Rewards](Tech-Rewards)
+
+## Tech Requirements
+Want certain things to happen once a player starts breaking a block? Set them on fire, maybe?  
+Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different .
+```YML
+
+```
+For a list of Requirements, see [Tech Requirements](Tech-Requirements)
+
+## Line Configuration
+Both `rewards` and `requirements` are String Lists containing Line Configs.
+These line configs have a key and then a short JSONObject containing required information.
+An example of two Line Configurations:
+Reward: `- 'permission{node="tt.example.permission"}'`
+This will grant the player the `tt.example.permission` when they unlock the entry.
+Requirement: `- 'entry{tree="example-tree",path="example-entry"}'`
+This will require the player to have unlocked the entry with an id of ´example-entry´ in the tech tree with the id: `example-tree`.
