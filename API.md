@@ -3,6 +3,8 @@
 Currently the API allows you to register your own Rewards and Requirements.
 Unique Events will also be implemented at a later date and will end up being documented here.
 
+A few examples of Rewards and Requirements can be found [here](https://github.com/ASangarin/TechTree/tree/master/examples).
+
 ## Custom Rewards & Requirements
 To create a custom Reward or Requirement you'll need to create a new class which implements `TechReward` or `TechRequirement` respectively.  
 You'll need to overwrite different methods to define how the reward/requirement will work:
