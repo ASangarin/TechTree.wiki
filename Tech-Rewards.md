@@ -11,7 +11,6 @@ Config Key | Description
 Config Name | Description
 ------------ | -------------
 [permission](Permission-Reward) | Gives the player a permission node
-
 ### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) Rewards
 Config Name | Description
 ------------ | -------------
