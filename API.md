@@ -9,14 +9,14 @@ A few examples of Rewards and Requirements can be found [here](https://github.co
 To create a custom Reward or Requirement you'll need to create a new class which implements `TechReward` or `TechRequirement` respectively.  
 You'll need to overwrite different methods to define how the reward/requirement will work:
 ### Rewards
-`reward(HumanEntity)` runs when the entry in context is unlocked  
+`reward(Player)` runs when the entry in context is unlocked  
 `setup(TechEntry, LineConfig)` is called when loading the reward from config.  
 (This is usually where you load the different arguments from the [Line Configuration](Configuration#line-configuration))
 ### Requirements
-`met(TechEntry, HumanEntity)` returns true if the requirements are met and false if they don't.  
+`met(TechEntry, Player)` returns true if the requirements are met and false if they don't.  
 `display(TechEntry, HumanEntity, boolean)` returns the string to represent the requirement in the entry lore.  
 It's recommended to use `FormatManager.get().getFormat(key).getFormat(boolean)` to use the locked/unlocked formatting feature.  
-`fulfill(TechEntry, HumanEntity)` runs when the entry in context is unlocked. Used to withdraw money or to take required items, etc.  
+`fulfill(TechEntry, Player)` runs when the entry in context is unlocked. Used to withdraw money or to take required items, etc.  
 `setup(TechEntry, LineConfig)` is called when loading the requirement from config.  
 (This is usually where you load the different arguments from the [Line Configuration](Configuration#line-configuration))
 ## Registering Rewards & Requirements
