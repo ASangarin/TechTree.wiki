@@ -15,3 +15,12 @@ Config Name | Description
 Config Name | Description
 ------------ | -------------
 [mmoitem](MMOItem-Requirement) | Requires the player to have a certain amount of MMOItems.
+### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) Requirements
+Config Name | Description
+------------ | -------------
+[mmoclass](MMOClass-Requirement) | Requires the player to have a specific MMOCore class.
+[mmolevel](MMOLevel-Requirement) | Requires the player to be a specific MMOCore class level.
+[mmoproflevel](MMOProfLevel-Requirement) | Requires the player to be a specific MMOCore profession level.
+[mmoattribute](MMOAttribute-Requirement) | Requires the player to have a specific value in an MMOCore attribute.
+[mmopoint](MMOPoint-Requirement) | Requires the player to have a specific amount of various MMOCore points.
+[mmoresource](MMOResource-Requirement) | Requires the player to have a specific amount of various MMOCore resources.
