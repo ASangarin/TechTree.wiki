@@ -14,7 +14,7 @@ You'll need to overwrite different methods to define how the reward/requirement 
 (This is usually where you load the different arguments from the [Line Configuration](Configuration#line-configuration))
 ### Requirements
 `met(TechEntry, Player)` returns true if the requirements are met and false if they don't.  
-`display(TechEntry, HumanEntity, boolean)` returns the string to represent the requirement in the entry lore.  
+`display(TechEntry, Player, boolean)` returns the string to represent the requirement in the entry lore.  
 It's recommended to use `FormatManager.get().getFormat(key).getFormat(boolean)` to use the locked/unlocked formatting feature.  
 `fulfill(TechEntry, Player)` runs when the entry in context is unlocked. Used to withdraw money or to take required items, etc.  
 `setup(TechEntry, LineConfig)` is called when loading the requirement from config.  
