@@ -5,6 +5,7 @@ See [Configuration](Configuration#tech-requirements)!
 Config Key | Description
 ------------ | -------------
 [entry](Entry-Requirement) | Requires the player to have another entry unlocked
+[items](Item-Requirement) | Requires the player to have a certain amount of vanilla items.
 
 ## List of Rewards from External Plugins
 ### [Vault](https://www.spigotmc.org/resources/vault.34315/) Requirements
