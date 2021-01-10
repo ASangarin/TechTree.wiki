@@ -10,7 +10,7 @@
 * **Vault-** [Permission](Permission-Reward)
 * **MMOCore-** [MMOExperience](MMOExperience-Reward)
 ### [Tech Requirements](Tech-Requirements)
-* [Entry](Entry-Requirement)  
+* [Entry](Entry-Requirement), [Items](Item-Requirement)  
 [**External Requirements**](Tech-Requirements#list-of-requirements-from-external-plugins)
 * **Vault -** [Money](Money-Requirement)
 * **MMOItems -** [MMOItem](MMOItem-Requirement)
