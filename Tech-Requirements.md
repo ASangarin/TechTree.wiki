@@ -4,8 +4,10 @@ See [Configuration](Configuration#tech-requirements)!
 ## List of Requirements
 Config Key | Description
 ------------ | -------------
-[entry](Entry-Requirement) | Requires the player to have another entry unlocked
+[entry](Entry-Requirement) | Requires the player to have another entry unlocked.
 [items](Item-Requirement) | Requires the player to have a certain amount of vanilla items.
+[level](Level-Requirement) | Requires the player to have a specific experience level.
+[exp](Exp-Requirement) | Requires the player to have a specific amount of experience points.
 
 ## List of Rewards from External Plugins
 ### [Vault](https://www.spigotmc.org/resources/vault.34315/) Requirements
