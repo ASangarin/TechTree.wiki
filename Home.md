@@ -6,7 +6,7 @@ TechTree is a configurable plugin that lets you add progression trees to your se
 They can be fully customized and are able to reward the player with a variety of different things.
 You can also fully customize the requirements for each entry!
 
-**Get TechTree at [SpigotMC](https://www.spigotmc.org/resources/techtree.82209/).**
+**Get TechTree at [SpigotMC](https://www.spigotmc.org/resources/techtree.98962/).**
 
 ### Common Wiki Links:
 - [Installation](https://github.com/ASangarin/TechTree/wiki/Installation)
