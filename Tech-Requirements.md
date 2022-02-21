@@ -27,3 +27,7 @@ Config Name | Description
 [mmoattribute](MMOAttribute-Requirement) | Requires the player to have a specific value in an MMOCore attribute.
 [mmopoint](MMOPoint-Requirement) | Requires the player to have a specific amount of various MMOCore points.
 [mmoresource](MMOResource-Requirement) | Requires the player to have a specific amount of various MMOCore resources.
+### [ExecutableItems](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8F-executable-items-%E2%AD%90-add-commands-triggers-on-your-items-%E2%AD%90-1-14-1-18.83070/) Requirements
+Config Name | Description
+------------ | -------------
+[execitem](ExecItem-Requirement) | Requires the player to have a certain amount of ExecutableItems.
