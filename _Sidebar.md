@@ -15,6 +15,7 @@
 * **Vault -** [Money](Money-Requirement)
 * **MMOItems -** [MMOItem](MMOItem-Requirement)
 * **MMOCore -** [MMOClass](MMOClass-Requirement), [MMOLevel](MMOLevel-Requirement), [MMOProfLevel](MMOProfLevel-Requirement), [MMOAttribute](MMOAttribute-Requirement), [MMOPoint](MMOPoint-Requirement), [MMOResource](MMOResource-Requirement)
+* **ExecutableItems -** [ExecItem](ExecItem-Requirement)
 ### [API](API)
 * [Custom Rewards & Requirements](API#custom-rewards--requirements)
 * [Registering Rewards & Requirements](API#registering-rewards--requirements)
