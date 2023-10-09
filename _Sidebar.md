@@ -6,11 +6,13 @@
 * [Compatible Plugins](Compatible-Plugins)
 ### [Tech Rewards](Tech-Rewards)
 * [Command](Command-Reward)  
+
 [**External Rewards**](Tech-Rewards#list-of-rewards-from-external-plugins)
 * **Vault -** [Permission](Permission-Reward)
 * **MMOCore -** [MMOExperience](MMOExperience-Reward)
 ### [Tech Requirements](Tech-Requirements)
 * [Entry](Entry-Requirement), [Items](Item-Requirement)  
+
 [**External Requirements**](Tech-Requirements#list-of-requirements-from-external-plugins)
 * **Vault -** [Money](Money-Requirement), [Permission](Permission-Requirement)
 * **MMOItems -** [MMOItem](MMOItem-Requirement)
