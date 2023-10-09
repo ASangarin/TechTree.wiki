@@ -14,6 +14,7 @@ Config Key | Description
 Config Name | Description
 ------------ | -------------
 [money](Money-Requirement) | Requires the player to pay a certain amount of Vault Economy.
+[permission](Permission-Requirement) | Requires the player to have a certain permission.
 ### [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) Requirements
 Config Name | Description
 ------------ | -------------
