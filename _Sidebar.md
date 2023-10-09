@@ -12,7 +12,7 @@
 ### [Tech Requirements](Tech-Requirements)
 * [Entry](Entry-Requirement), [Items](Item-Requirement)  
 [**External Requirements**](Tech-Requirements#list-of-requirements-from-external-plugins)
-* **Vault -** [Money](Money-Requirement)
+* **Vault -** [Money](Money-Requirement), [Permission](Permission-Requirement)
 * **MMOItems -** [MMOItem](MMOItem-Requirement)
 * **MMOCore -** [MMOClass](MMOClass-Requirement), [MMOLevel](MMOLevel-Requirement), [MMOProfLevel](MMOProfLevel-Requirement), [MMOAttribute](MMOAttribute-Requirement), [MMOPoint](MMOPoint-Requirement), [MMOResource](MMOResource-Requirement)
 * **ExecutableItems -** [ExecItem](ExecItem-Requirement)
